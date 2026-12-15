@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 
 export const navigation = [
   { href: "/", label: "Início" },
@@ -10,18 +11,15 @@ export const navigation = [
 
 export function Brand({ light = false }) {
   return (
-    <Link aria-label="Global Link Travel — página inicial" className="flex items-center gap-2.5" href="/">
-      <svg aria-hidden="true" className="h-11 w-11 shrink-0" fill="none" viewBox="0 0 48 48">
-        <path d="M7 28c.5 8.6 7.5 14 16.8 12.6 8.3-1.2 14.4-7.5 15.3-15.7" stroke="#0478fc" strokeLinecap="round" strokeWidth="4" />
-        <path d="M9 29c9.2 1.6 21.3-5.8 31-20" stroke="#0478fc" strokeLinecap="round" strokeWidth="4" />
-        <path d="m34.3 7.8 8.1-1.1-2.3 8-2.1-3.1-3.7 2.4-2.2-3.3 3.8-2.4-1.6-.5Z" fill="#0478fc" />
-        <path d="M10.3 21.5a15 15 0 0 1 11-11.1" stroke="#ffc000" strokeLinecap="round" strokeWidth="3.5" />
-        <path d="M17 33.3c5.8 3.8 13.7 2.5 17.7-3" stroke="#0478fc" strokeLinecap="round" strokeWidth="3.5" />
-      </svg>
-      <span className="leading-none">
-        <span className={`block text-[15px] font-black tracking-[0.08em] ${light ? "text-white" : "text-brand-ink"}`}>GLOBAL LINK</span>
-        <span className="mt-1 block text-[10px] font-bold tracking-[0.28em] text-brand-blue">TRAVEL &amp; SERVIÇOS</span>
-      </span>
+    <Link aria-label="Global Link Travel — página inicial" className={light ? "rounded-xl bg-white px-2 py-1" : "block"} href="/">
+      <Image
+        alt="Global Link Travel — Agência de Viagens"
+        className="h-auto w-[132px] sm:w-[150px]"
+        height={410}
+        priority
+        src="/images/global-link-travel-logo.png"
+        width={647}
+      />
     </Link>
   );
 }
