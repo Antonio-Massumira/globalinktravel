@@ -16,7 +16,7 @@ export function Brand({ light = false }) {
         alt="Global Link Travel — Agência de Viagens"
         className="h-auto w-[132px] sm:w-[150px]"
         height={410}
-        priority
+        priority={!light}
         src="/images/global-link-travel-logo.png"
         width={647}
       />
@@ -77,14 +77,8 @@ export function Header() {
 
 export function Footer() {
   return (
-    <footer className="bg-brand-blue text-white">
-      <div className="mx-auto grid max-w-7xl gap-10 px-5 py-14 md:grid-cols-[1.4fr_1fr_1fr] lg:px-8">
-        <div>
-          <Brand light />
-          <p className="mt-5 max-w-sm text-sm leading-7 text-blue-100/75">
-            Ligamos pessoas a lugares e experiências, com confiança, atenção e excelência em cada viagem.
-          </p>
-        </div>
+    <footer className="bg-[#0068e8] text-white">
+      <div className="mx-auto grid max-w-7xl gap-10 px-5 py-14 md:grid-cols-2 lg:px-8">
         <div>
           <h2 className="text-sm font-bold uppercase tracking-[0.16em] text-brand-gold">Explore</h2>
           <div className="mt-4 grid grid-cols-2 gap-x-4 gap-y-3">
@@ -96,14 +90,15 @@ export function Footer() {
         <div>
           <h2 className="text-sm font-bold uppercase tracking-[0.16em] text-brand-gold">Contacte-nos</h2>
           <a className="mt-4 block text-sm text-blue-100/75 hover:text-white" href="tel:+258872293391">+258 87 229 3391</a>
-          <p className="mt-2 text-sm leading-6 text-blue-100/75">Maxaquene, Rua da Resistência, n.º 743<br />Maputo, Moçambique</p>
+          <p className="mt-2 text-sm leading-6 text-blue-100/75">Av. 24 de Julho, n.º 1234<br />Maputo, Moçambique</p>
           <a className="mt-4 inline-flex rounded-full border border-white/25 px-4 py-2 text-sm font-semibold hover:bg-white/10" href="https://wa.me/258872293391">WhatsApp</a>
         </div>
       </div>
       <div className="border-t border-white/10">
-        <p className="mx-auto max-w-7xl px-5 py-5 text-xs text-blue-100/55">
-          © {new Date().getFullYear()} Global Link Travel &amp; Serviços. Todos os direitos reservados.
-        </p>
+        <div className="mx-auto flex max-w-7xl flex-col items-start gap-5 px-5 py-6 md:flex-row md:items-center md:justify-between lg:px-8">
+          <p className="text-xs text-blue-100/75">© {new Date().getFullYear()} Global Link Travel &amp; Serviços. Todos os direitos reservados.</p>
+          <Brand light />
+        </div>
       </div>
     </footer>
   );
