@@ -26,7 +26,7 @@ export default function HomePage() {
               Viagens, reservas e experiências pensadas à sua medida. Conte com uma equipa que cuida de cada detalhe, do primeiro plano à chegada.
             </p>
             <div className="mt-9 flex flex-wrap gap-4">
-              <a className="inline-flex items-center gap-2 rounded-full bg-brand-gold px-6 py-4 font-extrabold text-brand-ink transition hover:bg-yellow-300" href="https://wa.me/258863428008">
+              <a className="inline-flex items-center gap-2 rounded-full bg-brand-gold px-6 py-4 font-extrabold text-brand-ink transition hover:bg-yellow-300" href="https://wa.me/258872293391">
                 Planear a minha viagem <Icon className="h-5 w-5" name="arrow" />
               </a>
               <Link className="inline-flex items-center rounded-full border border-white/50 px-6 py-4 font-bold text-white transition hover:bg-white/10" href="/servicos/">Conheça os serviços</Link>
@@ -82,7 +82,7 @@ export default function HomePage() {
       <section className="px-5 pb-20 md:pb-28">
         <div className="mx-auto flex max-w-7xl flex-col items-start justify-between gap-6 rounded-[2rem] bg-brand-blue p-8 text-white md:flex-row md:items-center md:p-12">
           <div><p className="text-xs font-bold uppercase tracking-[0.2em] text-brand-gold">Vamos conversar?</p><h2 className="mt-3 max-w-2xl text-3xl font-black md:text-4xl">Conte-nos para onde quer ir.</h2><p className="mt-3 text-blue-50/85">A nossa equipa está pronta para ajudar a planear a sua próxima viagem.</p></div>
-          <a className="inline-flex shrink-0 items-center gap-2 rounded-full bg-brand-gold px-6 py-4 font-extrabold text-brand-ink hover:bg-yellow-300" href="https://wa.me/258863428008">Fale connosco <Icon className="h-5 w-5" name="arrow" /></a>
+          <a className="inline-flex shrink-0 items-center gap-2 rounded-full bg-brand-gold px-6 py-4 font-extrabold text-brand-ink hover:bg-yellow-300" href="https://wa.me/258872293391">Fale connosco <Icon className="h-5 w-5" name="arrow" /></a>
         </div>
       </section>
     </>

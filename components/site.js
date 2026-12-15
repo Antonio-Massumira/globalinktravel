@@ -11,7 +11,7 @@ export const navigation = [
 
 export function Brand({ light = false }) {
   return (
-    <Link aria-label="Global Link Travel — página inicial" className={light ? "rounded-xl bg-white px-2 py-1" : "block"} href="/">
+    <Link aria-label="Global Link Travel — página inicial" className={light ? "inline-flex items-center rounded-2xl bg-white p-2" : "block"} href="/">
       <Image
         alt="Global Link Travel — Agência de Viagens"
         className="h-auto w-[132px] sm:w-[150px]"
@@ -55,7 +55,7 @@ export function Header() {
             </Link>
           ))}
         </nav>
-        <a className="hidden rounded-full bg-brand-blue px-5 py-3 text-sm font-bold text-white transition hover:bg-blue-700 md:inline-flex" href="https://wa.me/258863428008">
+        <a className="hidden rounded-full bg-brand-blue px-5 py-3 text-sm font-bold text-white transition hover:bg-blue-700 md:inline-flex" href="https://wa.me/258872293391">
           Fale connosco
         </a>
         <details className="relative md:hidden">
@@ -77,7 +77,7 @@ export function Header() {
 
 export function Footer() {
   return (
-    <footer className="bg-brand-ink text-white">
+    <footer className="bg-brand-blue text-white">
       <div className="mx-auto grid max-w-7xl gap-10 px-5 py-14 md:grid-cols-[1.4fr_1fr_1fr] lg:px-8">
         <div>
           <Brand light />
@@ -95,9 +95,9 @@ export function Footer() {
         </div>
         <div>
           <h2 className="text-sm font-bold uppercase tracking-[0.16em] text-brand-gold">Contacte-nos</h2>
-          <a className="mt-4 block text-sm text-blue-100/75 hover:text-white" href="tel:+258863428008">+258 86 342 8008</a>
+          <a className="mt-4 block text-sm text-blue-100/75 hover:text-white" href="tel:+258872293391">+258 87 229 3391</a>
           <p className="mt-2 text-sm leading-6 text-blue-100/75">Maxaquene, Rua da Resistência, n.º 743<br />Maputo, Moçambique</p>
-          <a className="mt-4 inline-flex rounded-full border border-white/25 px-4 py-2 text-sm font-semibold hover:bg-white/10" href="https://wa.me/258863428008">WhatsApp</a>
+          <a className="mt-4 inline-flex rounded-full border border-white/25 px-4 py-2 text-sm font-semibold hover:bg-white/10" href="https://wa.me/258872293391">WhatsApp</a>
         </div>
       </div>
       <div className="border-t border-white/10">
